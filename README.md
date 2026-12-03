@@ -83,11 +83,11 @@ ns2.pratikpathak.com
 
 ### 📕 Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [ES7+ React VSIX Download: Offline Install Guide for VS Code](https://pratikpathak.com/es7-react-vsix-download-offline-install-guide/)
 - [JS-CSS-HTML Formatter VSIX Download: Offline Install Guide for VS Code](https://pratikpathak.com/js-css-html-formatter-vsix-download-offline-install-guide/)
 - [PHP Formatter VSIX Download: Offline Install Guide for VS Code](https://pratikpathak.com/php-formatter-vsix-download-offline-install-guide/)
 - [PHP Namespace Resolver VSIX Download: Offline Install Guide for VS Code](https://pratikpathak.com/php-namespace-resolver-vsix-download-offline-install-guide/)
 - [PHP Intelephense VSIX Download: Offline Install Guide for VS Code](https://pratikpathak.com/php-intelephense-vsix-download-offline-install-guide/)
-- [PHP Profiler VSIX Download: Offline Install Guide for VS Code](https://pratikpathak.com/php-profiler-vsix-download-offline-install-guide/)
 <!-- BLOG-POST-LIST:END -->
 
 
